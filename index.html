@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOMENT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo-text">MOMENT</div>
+        <div class="menu">Buscar / Menú</div>
+    </header>
+
+    <section class="jumbotron">
+        <img src="moment.jpg.jpeg" alt="Moment Logo" class="logo-jumbo"> 
+        <h2 class="eslogan">Úsalo cuando lo necesites,<br> devuélvelo cuando termines.</h2>
+        <p class="descripcion-diseño">
+          MOMENT es un servicio de renta inteligente: audífonos, cargadores, botiquines y más, 
+          disponible por horas. Para esos momentos donde necesitas algo urgente y no quieres comprar.
+        </p>
+
+        <form id="formCorreo" class="actions">
+            <input type="email" id="correo" placeholder="Introduce tu correo" required>
+            <button> Listo </button>
+            <button type="submit">Ver productos</button>
+        </form>
+        <p id="mensaje" style="margin-top:10px; color:green; font-weight:bold;"></p>
+    </section>
+
+    <section class="catalogo">
+      <article class="producto">
+        <h3>🎧 Audífonos</h3>
+        <p>Renta por 2 horas - $80</p>
+      </article>
+      <article class="producto">
+        <h3>🔌 Cargador</h3>
+        <p>Renta por 1 hora - $20</p>
+      </article>
+      <article class="producto">
+        <h3>🩹 Botiquín</h3>
+        <p>Renta por 1 día - $60</p>
+      </article>
+      <article class="producto">
+        <h3>♻️🛍️ Bolsas</h3>
+        <p>Renta por 1 día - $50</p>
+      </article>
+      <article class="producto">
+        <h3>🪑 Silla</h3>
+        <p>Renta por 1 hora - $30</p>
+      </article>
+    </section>
+
+    <section class="blog" id="articulos">
+        <h2>BLOG</h2>
+        <div class="blog-grid">
+            <div class="blog-item">
+                <img src="audifono.jpg" alt="Audífonos">
+                <span class="tag">AUDÍFONOS</span>
+                <h3>Audífonos inalámbricos, de diadema</h3>
+            </div>
+            <div class="blog-item">
+                <img src="kit.jpg" alt="Kit de emergencia">
+                <span class="tag red">KIT DE EMERGENCIA</span>
+                <h3>Alcohol, Almohadillas...</h3>
+            </div>
+            <div class="blog-item">
+                <img src="cargadores.jpg" alt="Cargadores">
+                <span class="tag">CARGADORES</span>
+                <h3>Cargadores tipo C, universales, Apple</h3>
+            </div>
+            <div class="blog-item">
+                <img src="bolsas.jpg" alt="Bolsas">
+                <span class="tag">BOLSAS</span>
+                <h3>Bolsas, reutilizables o de plastico </h3>
+            </div>
+            <div class="blog-item">
+                <img src="silla.jpg" alt="Silla">
+                <span class="tag">Sillas</span>
+                <h3>Sillas despegables</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="adicionales" id="adicionales">
+      <h2>ADICIONALES</h2>
+      <div class="ad-grid">
+        <div class="ad-item">
+          <label>⏱ Tiempo de uso</label>
+          <select>
+            <option>Selecciona tiempo</option>
+            <option>1 hora</option>
+            <option>1 día</option>
+            <option>1 semana</option>
+          </select>
+        </div>
+        <div class="ad-item">
+          <label>📅 Fecha de entrega</label>
+          <input type="date">
+          <input type="time" style="margin-top:10px;">
+        </div>
+        <div class="ad-item">
+          <label>📍 Ubicación del producto</label>
+          <form id="formUbicacion">
+            <input type="text" id="ubicacion" placeholder="Ej. Biblioteca, Edificio C...">
+            <button type="submit" class="btn-mini">Guardar ubicación</button>
+          </form>
+          <p id="mensajeUbicacion" style="color:green; font-size:12px;"></p>
+        </div>
+        <div class="ad-item">
+          <label>💬 Quejas o sugerencias</label>
+          <textarea placeholder="Escribe aquí tu comentario..."></textarea>
+          <button class="btn-enviar">Enviar</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="circulo-nav">
+      <a>ESTADO DE TU PEDIDO</a>
+      <a href="index.html">INICIO</a>
+      <a href="registro.html">REGISTRO</a>
+      <a>CONTACTO</a>
+    </div>
+
+    <footer>
+      <p>MOMENT © 2026 | Instagram | Facebook | WhatsApp</p>
+    </footer>
+
+<script>
+document.getElementById('formCorreo').addEventListener('submit', function(e){
+  e.preventDefault();
+  document.getElementById('mensaje').textContent = '¡Correo guardado! Revisa tus productos.';
+});
+document.getElementById('formUbicacion').addEventListener('submit', function(e){
+  e.preventDefault();
+  document.getElementById('mensajeUbicacion').textContent = 'Ubicación guardada: ' + document.getElementById('ubicacion').value;
+});
+</script>
+</body>
+</html>
+
+</body>
+</html>
